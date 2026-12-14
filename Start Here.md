@@ -22,10 +22,10 @@ Reviewed: ""
 
 ## 3. 建第一页
 复制 `system/Templates/模板 - 作业.md` 到 `tasks/`，命名 `YYYY-MM-DD 课程 作业名`。
-只填四个属性：Course、Due、Status、Source。其余留空比猜好。
+先记录 SourceSystem 与 TaskID，再填 Course、Term、Due、Status 和 Source；没有平台 ID 时记录 AssignmentCode 并核实身份。未知留空，多个候选先问。
 
 ## 4. 跑一次变更
-找一件真的改过截止日期的作业，按 `system/Workflows/作业与截止.md` 只改 `Due` 并追加一行变更记录。
+找一件真的改过截止日期的作业，按 `system/Workflows/作业与截止.md` 按来源系统与任务 ID 找到原页，更新 `Due`（含已知时间与时区）并追加变更时间、旧值、新值和来源链接。
 如果你顺手建了第二条任务页，说明规则没被遵守——回去读第二遍。
 
 ## 用 agent 的时候
